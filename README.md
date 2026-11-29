@@ -12,7 +12,7 @@ dhbhr
 dbbvhr
 dbbbe
 bbcgb
-db b d
+db b 
 dnrvcbd
 sv cvd
 dv. dv

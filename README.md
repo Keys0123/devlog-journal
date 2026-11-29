@@ -14,7 +14,7 @@ dbbbe
 bbcgb
 db b 
 dnrvcbd
-sv cvd
+sv 
 dv. dv
 nbvv
 vscbbd

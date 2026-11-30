@@ -9,7 +9,6 @@ nnvv
 lfufyfu
 bdbv
 dhbhr
-dbbbe
 bbcgb
 db b 
 

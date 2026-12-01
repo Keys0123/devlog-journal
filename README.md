@@ -10,7 +10,7 @@ lfufyfu
 bdbv
 dhbhr
 bbcgb
-db b 
+db 
 
 sv 
 dv. dv

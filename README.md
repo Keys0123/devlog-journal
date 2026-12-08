@@ -11,7 +11,7 @@ sb bbd
 lvsvsbbd
 vecdbe
 
-bsbnd
+
 duntvf
 sv svvvd
 dv. dv

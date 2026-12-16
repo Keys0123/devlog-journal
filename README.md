@@ -13,7 +13,7 @@ dnvvvd
 bevcvf. xcvb
 hbcbn
 
-sv svvvd
+
 dv. dv
 nbvv
 vscbbd

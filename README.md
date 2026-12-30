@@ -7,7 +7,6 @@ vcxghjg
 its not workin2025-08-09:
 jevv
 ccshubv
-sb cd
 dbb bd
 dvvdvbnevvr
 dnvvvdsb vd
